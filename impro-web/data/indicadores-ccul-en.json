@@ -1,0 +1,80 @@
+{
+  "_comment": "English labels for the CCUL project-specific indicators hard-coded in methodology.js. Applied as overrides when the application runs in English mode (lang=en).",
+  "overrides": {
+    "CCUL-1143": {
+      "name": "Fire risk (% probability)",
+      "factorName": "Fire risk",
+      "description": "Probability of wildfire in the area (0 = negligible, 100 = extreme). Decreasing function: the higher the risk, the lower the environmental quality."
+    },
+    "CCUL-1241": {
+      "name": "Ecotone density",
+      "factorName": "Ecotones",
+      "description": "Density of ecotonal edges (higher values correspond to greater diversity)."
+    },
+    "CCUL-3211": {
+      "name": "Social acceptability of the project",
+      "factorName": "Social acceptability",
+      "description": "Public acceptance index for the project (0 = full rejection, 100 = full acceptance)."
+    },
+    "CCUL-3331": {
+      "name": "Compatibility with land-use planning",
+      "factorName": "Land-use classification",
+      "description": "0 = fully compatible; higher values indicate the extent of land-use reclassification required."
+    },
+    "CCUL-1121": {
+      "name": "Reduction of receiving catchment area",
+      "factorName": "Hydrological regime",
+      "description": "Percentage of the receiving catchment area lost to surface sealing."
+    },
+    "CCUL-1141": {
+      "name": "Loss of recharge surface",
+      "factorName": "Aquifer recharge",
+      "description": "Percentage loss of permeable surface available for aquifer recharge."
+    },
+    "CCUL-1142": {
+      "name": "Erosion rate",
+      "factorName": "Erosion / sedimentation",
+      "description": "Soil loss through sheet and rill erosion, in tonnes per hectare per year."
+    },
+    "CCUL-2121": {
+      "name": "Visibility from elevated vantage points",
+      "factorName": "Viewshed potential",
+      "description": "Number of observation points with wide-ranging visibility over the study area."
+    },
+    "CCUL-1211": {
+      "name": "Natural vegetation cover",
+      "factorName": "Vegetation units",
+      "description": "Composite index combining natural vegetation cover and its diversity."
+    },
+    "CCUL-1221": {
+      "name": "Faunal habitat diversity",
+      "factorName": "Faunal habitats",
+      "description": "Composite index of the quality and diversity of wildlife habitats."
+    },
+    "CCUL-1131": {
+      "name": "Morphological alteration of the terrain",
+      "factorName": "Relief and topographic character",
+      "description": "Percentage of the original topographic profile that is altered by the project."
+    },
+    "CCUL-1132": {
+      "name": "Preserved soil agrological capacity",
+      "factorName": "Soil agrological capacity",
+      "description": "Soil agrological class (0 = unproductive, 5 = maximum productive capacity)."
+    },
+    "CCUL-3121": {
+      "name": "Availability for hunting and dog-training",
+      "factorName": "Hunting",
+      "description": "Surface area available for hunting and gun-dog training activities."
+    },
+    "CCUL-3122": {
+      "name": "Availability for informal recreation",
+      "factorName": "Informal recreation",
+      "description": "Surface area available for open-air informal recreation."
+    },
+    "CCUL-3131": {
+      "name": "Rural path connectivity",
+      "factorName": "Rural paths",
+      "description": "Continuity of the traditional network of rural paths and tracks."
+    }
+  }
+}

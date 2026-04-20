@@ -1,0 +1,28 @@
+{
+  "descripcion": "Generic environmental-factor tree (seed template). Based on the standard structure of Spanish EIA studies, organised in abiotic (inert physical), biotic, perceptual and socio-economic media. UIP weights are indicative and sum to 1000.",
+  "nodos": [
+    { "codigo": "A",     "nombre": "Inert physical medium",          "parentCodigo": null,  "peso": 0   },
+    {   "codigo": "A.1", "nombre": "Air (atmospheric quality)",      "parentCodigo": "A",   "peso": 50  },
+    {   "codigo": "A.2", "nombre": "Noise and vibration",            "parentCodigo": "A",   "peso": 40  },
+    {   "codigo": "A.3", "nombre": "Soil",                           "parentCodigo": "A",   "peso": 80  },
+    {   "codigo": "A.4", "nombre": "Surface water",                  "parentCodigo": "A",   "peso": 70  },
+    {   "codigo": "A.5", "nombre": "Groundwater",                    "parentCodigo": "A",   "peso": 60  },
+    {   "codigo": "A.6", "nombre": "Geology and geomorphology",      "parentCodigo": "A",   "peso": 40  },
+
+    { "codigo": "B",     "nombre": "Biotic medium",                  "parentCodigo": null,  "peso": 0   },
+    {   "codigo": "B.1", "nombre": "Vegetation / flora",             "parentCodigo": "B",   "peso": 90  },
+    {   "codigo": "B.2", "nombre": "Fauna",                          "parentCodigo": "B",   "peso": 90  },
+    {   "codigo": "B.3", "nombre": "Habitats and ecosystems",        "parentCodigo": "B",   "peso": 80  },
+
+    { "codigo": "C",     "nombre": "Perceptual medium",              "parentCodigo": null,  "peso": 0   },
+    {   "codigo": "C.1", "nombre": "Landscape",                      "parentCodigo": "C",   "peso": 70  },
+    {   "codigo": "C.2", "nombre": "Cultural and archaeological heritage", "parentCodigo": "C", "peso": 50 },
+
+    { "codigo": "D",     "nombre": "Socio-economic medium",          "parentCodigo": null,  "peso": 0   },
+    {   "codigo": "D.1", "nombre": "Population and human health",    "parentCodigo": "D",   "peso": 80  },
+    {   "codigo": "D.2", "nombre": "Employment and economic activity", "parentCodigo": "D", "peso": 60  },
+    {   "codigo": "D.3", "nombre": "Land use",                       "parentCodigo": "D",   "peso": 50  },
+    {   "codigo": "D.4", "nombre": "Infrastructure and services",    "parentCodigo": "D",   "peso": 50  },
+    {   "codigo": "D.5", "nombre": "Territorial system",             "parentCodigo": "D",   "peso": 40  }
+  ]
+}

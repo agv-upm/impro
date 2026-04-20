@@ -1,0 +1,9 @@
+{
+  "name": "impro5-web-en",
+  "version": "0.31.0",
+  "private": true,
+  "description": "IMPRO5 — English academic open-access web build (single-file HTML). Accompanies the EIA methodology article.",
+  "scripts": {
+    "build": "node build.js"
+  }
+}

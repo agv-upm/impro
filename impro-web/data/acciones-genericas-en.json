@@ -1,0 +1,43 @@
+{
+  "descripcion": "Generic project-action tree for a standard construction project. Adaptable to roads, buildings, infrastructure and similar works.",
+  "nodos": [
+    { "codigo": "1",   "nombre": "Planning and design phase",              "parentCodigo": null },
+    { "codigo": "1.1", "nombre": "Project siting",                         "parentCodigo": "1" },
+    { "codigo": "1.2", "nombre": "Land-use expectations and reclassifications", "parentCodigo": "1" },
+
+    { "codigo": "2",     "nombre": "Construction phase",                   "parentCodigo": null },
+    { "codigo": "2.1",   "nombre": "Land occupation",                      "parentCodigo": "2" },
+    { "codigo": "2.1.1", "nombre": "Buildings, access roads and ancillary areas", "parentCodigo": "2.1" },
+    { "codigo": "2.1.2", "nombre": "Site presence of works (machinery and stockpiles)", "parentCodigo": "2.1" },
+    { "codigo": "2.2",   "nombre": "Construction works",                   "parentCodigo": "2" },
+    { "codigo": "2.2.1", "nombre": "Site clearing and grubbing",           "parentCodigo": "2.2" },
+    { "codigo": "2.2.2", "nombre": "Earthworks",                           "parentCodigo": "2.2" },
+    { "codigo": "2.2.3", "nombre": "Construction traffic and machinery operation", "parentCodigo": "2.2" },
+    { "codigo": "2.2.4", "nombre": "Building and civil-engineering works", "parentCodigo": "2.2" },
+    { "codigo": "2.3",   "nombre": "Effluent generation",                  "parentCodigo": "2" },
+    { "codigo": "2.3.1", "nombre": "Atmospheric emissions",                "parentCodigo": "2.3" },
+    { "codigo": "2.3.2", "nombre": "Liquid discharges",                    "parentCodigo": "2.3" },
+    { "codigo": "2.3.3", "nombre": "Solid waste",                          "parentCodigo": "2.3" },
+    { "codigo": "2.4",   "nombre": "Resource consumption",                 "parentCodigo": "2" },
+    { "codigo": "2.4.1", "nombre": "Resource consumption: aggregates and materials", "parentCodigo": "2.4" },
+    { "codigo": "2.4.2", "nombre": "Resource consumption: water",          "parentCodigo": "2.4" },
+    { "codigo": "2.5",   "nombre": "Physical site delimitation",           "parentCodigo": "2" },
+    { "codigo": "2.5.1", "nombre": "Fencing and staking",                  "parentCodigo": "2.5" },
+
+    { "codigo": "3",     "nombre": "Operation phase",                      "parentCodigo": null },
+    { "codigo": "3.1",   "nombre": "Presence of the infrastructure",       "parentCodigo": "3" },
+    { "codigo": "3.1.1", "nombre": "Visual intrusion",                     "parentCodigo": "3.1" },
+    { "codigo": "3.2",   "nombre": "Traffic and visitor inflow",           "parentCodigo": "3" },
+    { "codigo": "3.2.1", "nombre": "Increase in traffic",                  "parentCodigo": "3.2" },
+    { "codigo": "3.2.2", "nombre": "Traffic emissions",                    "parentCodigo": "3.2" },
+    { "codigo": "3.2.3", "nombre": "Traffic noise",                        "parentCodigo": "3.2" },
+    { "codigo": "3.3",   "nombre": "Operational effluent generation",      "parentCodigo": "3" },
+    { "codigo": "3.3.1", "nombre": "Atmospheric emissions",                "parentCodigo": "3.3" },
+    { "codigo": "3.3.2", "nombre": "Liquid discharges",                    "parentCodigo": "3.3" },
+    { "codigo": "3.3.3", "nombre": "Solid waste",                          "parentCodigo": "3.3" },
+
+    { "codigo": "4",     "nombre": "Abandonment and decommissioning phase", "parentCodigo": null },
+    { "codigo": "4.1",   "nombre": "Demolition and removal",               "parentCodigo": "4" },
+    { "codigo": "4.2",   "nombre": "Environmental restoration",            "parentCodigo": "4" }
+  ]
+}

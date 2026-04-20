@@ -1,0 +1,50 @@
+{
+  "descripcion": "Library of standard mitigation measures grouped by environmental theme. Intended as editable starting points.",
+  "medidas": [
+    { "tema":"aire",       "tipo":"preventiva",    "descripcion":"Periodic watering of haul roads and stockpile areas to minimise suspended particulate matter.", "objetivo":"Reduce dust emissions", "eficacia":"alta", "responsable":"Contractor" },
+    { "tema":"aire",       "tipo":"preventiva",    "descripcion":"Tarpaulin covering of aggregate and earth-haulage trucks.", "objetivo":"Prevent particulate dispersion during transport", "eficacia":"muy_alta", "responsable":"Contractor" },
+    { "tema":"aire",       "tipo":"correctora",    "descripcion":"Installation of particulate filters and localised extraction at process emission sources.", "objetivo":"Comply with ducted emission limits", "eficacia":"muy_alta", "responsable":"Facility operator" },
+    { "tema":"aire",       "tipo":"mitigadora",    "descripcion":"Scheduling of dust-generating activities within low-sensitivity time windows (avoiding high-wind periods).", "objetivo":"Reduce the exposed population", "eficacia":"media", "responsable":"Environmental site manager" },
+
+    { "tema":"ruido",      "tipo":"preventiva",    "descripcion":"Restrict noisy works to daytime hours (08:00\u201320:00) on working days.", "objetivo":"Protect night-time rest for the resident population", "eficacia":"alta", "responsable":"Contractor" },
+    { "tema":"ruido",      "tipo":"correctora",    "descripcion":"Concrete or treated-timber acoustic barriers along sections close to residential areas.", "objetivo":"Reduce traffic noise level by more than 10 dB(A)", "eficacia":"muy_alta", "responsable":"Contractor / Operator" },
+    { "tema":"ruido",      "tipo":"mitigadora",    "descripcion":"Sound-absorbing asphalt surfacing on noise-sensitive road sections.", "objetivo":"Reduce rolling-noise emission", "eficacia":"alta", "responsable":"Contractor" },
+
+    { "tema":"suelo",      "tipo":"preventiva",    "descripcion":"Selective stripping of the top 30 cm of topsoil and stockpiling in windrows no higher than 2 m during the works.", "objetivo":"Preserve the edaphic resource for later restoration", "eficacia":"muy_alta", "responsable":"Contractor" },
+    { "tema":"suelo",      "tipo":"correctora",    "descripcion":"Mechanical decompaction and ripping to a depth of 40 cm on compacted surfaces once the works are complete.", "objetivo":"Restore soil structure", "eficacia":"alta", "responsable":"Contractor" },
+    { "tema":"suelo",      "tipo":"preventiva",    "descripcion":"Installation of anti-erosion barriers (straw wattles, biodegradable geotextiles) on slopes during the works.", "objetivo":"Prevent erosion on bare ground", "eficacia":"alta", "responsable":"Contractor" },
+
+    { "tema":"agua",       "tipo":"preventiva",    "descripcion":"Sedimentation ponds for construction-site water prior to discharge into the receiving environment.", "objetivo":"Reduce suspended solids below the regulatory limit", "eficacia":"muy_alta", "responsable":"Contractor" },
+    { "tema":"agua",       "tipo":"correctora",    "descripcion":"Tertiary treatment (filtration and UV disinfection) at the facility's final outfall.", "objetivo":"Ensure effluent quality in compliance with RD 817/2015", "eficacia":"muy_alta", "responsable":"Operator" },
+    { "tema":"agua",       "tipo":"compensatoria", "descripcion":"Environmental restoration of an equivalent stretch of watercourse downstream of the discharge point.", "objetivo":"Compensate the loss of water quality in the affected reach", "eficacia":"alta", "responsable":"Developer" },
+    { "tema":"agua",       "tipo":"preventiva",    "descripcion":"Sustainable Urban Drainage Systems (SuDS) with controlled infiltration for urban stormwater runoff.", "objetivo":"Restore the natural hydrological cycle", "eficacia":"alta", "responsable":"Designer / Operator" },
+
+    { "tema":"vegetacion", "tipo":"correctora",    "descripcion":"Perimeter revegetation with native species characteristic of the area (based on potential-vegetation series).", "objetivo":"Re-establish vegetation cover in the affected area", "eficacia":"alta", "responsable":"Contractor / Operator" },
+    { "tema":"vegetacion", "tipo":"preventiva",    "descripcion":"Transplantation of notable trees (DBH > 30 cm) into on-site nurseries with guaranteed irrigation.", "objetivo":"Preserve specimens of botanical interest", "eficacia":"media", "responsable":"Contractor" },
+    { "tema":"vegetacion", "tipo":"compensatoria", "descripcion":"Reforestation of an equivalent area of nearby degraded land using species from the climax vegetation series.", "objetivo":"Compensate the net loss of vegetation cover", "eficacia":"alta", "responsable":"Developer" },
+    { "tema":"vegetacion", "tipo":"preventiva",    "descripcion":"Staking and signage of exclusion zones (biological reserves) outside the works perimeter.", "objetivo":"Prevent accidental impacts on high-value enclaves", "eficacia":"muy_alta", "responsable":"Environmental site manager" },
+
+    { "tema":"fauna",      "tipo":"correctora",    "descripcion":"Wildlife overpasses (\u2265 50 m wide) or underpasses (\u2265 2.5 m high) every 2 km along barrier sections.", "objetivo":"Maintain ecological connectivity of the territory", "eficacia":"alta", "responsable":"Designer / Contractor" },
+    { "tema":"fauna",      "tipo":"preventiva",    "descripcion":"Adjustment of the works schedule to avoid the breeding season of sensitive species present in the area.", "objetivo":"Minimise direct mortality and nest abandonment", "eficacia":"muy_alta", "responsable":"Environmental site manager" },
+    { "tema":"fauna",      "tipo":"correctora",    "descripcion":"Installation of anti-collision and anti-electrocution devices (bird diverters, cross-arm insulation) on overhead power lines.", "objetivo":"Reduce avifauna casualties", "eficacia":"muy_alta", "responsable":"Line owner" },
+    { "tema":"fauna",      "tipo":"mitigadora",    "descripcion":"2 m perimeter fencing with terrestrial-wildlife exclusion mesh along conflict-prone sections.", "objetivo":"Prevent roadkill and access to hazardous areas", "eficacia":"alta", "responsable":"Contractor" },
+
+    { "tema":"paisaje",    "tipo":"correctora",    "descripcion":"Vegetative visual-screen belts using native evergreen species at points of high intervisibility.", "objetivo":"Reduce visual intrusion on scenic viewsheds", "eficacia":"alta", "responsable":"Contractor / Operator" },
+    { "tema":"paisaje",    "tipo":"mitigadora",    "descripcion":"Chromatic treatment of walls, cladding and roofs using integrating colours (earth tones, muted greens).", "objetivo":"Reduce chromatic contrast with the surroundings", "eficacia":"media", "responsable":"Designer" },
+    { "tema":"paisaje",    "tipo":"correctora",    "descripcion":"Landscape integration of embankments through hydroseeding with native herbaceous mixes and slope softening.", "objetivo":"Reduce the visual and erosive impact of slopes", "eficacia":"alta", "responsable":"Contractor" },
+
+    { "tema":"residuos",   "tipo":"preventiva",    "descripcion":"Construction and demolition waste management plan in compliance with RD 105/2008, with an on-site collection point and source separation.", "objetivo":"Maximise recovery and minimise landfill disposal", "eficacia":"alta", "responsable":"Contractor" },
+    { "tema":"residuos",   "tipo":"preventiva",    "descripcion":"Impervious platform with bunded secondary containment for the storage of used oils, fuels and chemicals.", "objetivo":"Prevent accidental spills to soil", "eficacia":"muy_alta", "responsable":"Contractor" },
+
+    { "tema":"patrimonio", "tipo":"preventiva",    "descripcion":"Preliminary archaeological survey and on-site supervision of earthworks by a qualified archaeologist.", "objetivo":"Identify and protect uninventoried archaeological remains", "eficacia":"muy_alta", "responsable":"Developer (archaeologist)" },
+    { "tema":"patrimonio", "tipo":"compensatoria", "descripcion":"Comprehensive archaeological recording (planimetry, photography, sampling) of affected features prior to the works.", "objetivo":"Preserve the scientific record of the heritage", "eficacia":"alta", "responsable":"Developer (archaeologist)" },
+
+    { "tema":"social",     "tipo":"preventiva",    "descripcion":"Stakeholder engagement and communication plan, including a complaints-and-suggestions channel operating throughout the works.", "objetivo":"Channel and respond to community concerns", "eficacia":"media", "responsable":"Developer" },
+    { "tema":"social",     "tipo":"compensatoria", "descripcion":"Provision of alternative roads and accesses, maintained for the duration of closures or diversions.", "objetivo":"Maintain rural and functional connectivity", "eficacia":"alta", "responsable":"Contractor" },
+    { "tema":"social",     "tipo":"compensatoria", "descripcion":"Alternative hunting reserve or enhancement of an adjoining game estate to compensate the affected area.", "objetivo":"Maintain local hunting activity", "eficacia":"media", "responsable":"Developer" },
+    { "tema":"social",     "tipo":"compensatoria", "descripcion":"Provision of alternative equipped recreational areas in the immediate surroundings.", "objetivo":"Maintain the recreational capacity of the area", "eficacia":"media", "responsable":"Developer / Municipality" },
+
+    { "tema":"general",    "tipo":"preventiva",    "descripcion":"Environmental supervision of the works by a qualified specialist, with monthly reports and monitoring indicators.", "objetivo":"Ensure correct implementation of the proposed measures", "eficacia":"muy_alta", "responsable":"Environmental site manager" },
+    { "tema":"general",    "tipo":"preventiva",    "descripcion":"Environmental induction training for all site personnel at the start of each new phase.", "objetivo":"Raise awareness and prevent accidental impacts", "eficacia":"media", "responsable":"Contractor" }
+  ]
+}

@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use Impro in academic work, please cite both the software (this DOI) and the accompanying article."
+title: "Impro — single-file web application for systematic Environmental Impact Assessment"
+abstract: >
+  Impro is an open-access, single-file web application that operationalises the full
+  systematic Environmental Impact Assessment workflow of Gómez Orea (2002, 2013):
+  hierarchical decomposition of project actions and environmental factors, quantitative
+  / qualitative / simple-judgment valuation, indicator-based transformation functions,
+  eleven incidence attributes, context-dependent overlap treatment, sensitivity and
+  confidence analyses, and alternative comparison. It ships with the Galicia City of
+  Culture case study so every result reported in the companion article is reproducible.
+authors:
+  - family-names: "Gómez Villarino"
+    given-names: "Alejandro"
+    email: alejandro.gomez.villarino@upm.es
+    affiliation: "Universidad Politécnica de Madrid"
+  - family-names: "Gómez Villarino"
+    given-names: "Teresa"
+  - family-names: "Gómez Villarino"
+    given-names: "Miguel"
+  - family-names: "López Santiago"
+    given-names: "Jesús"
+version: "0.31"
+date-released: "2026-04-20"
+license: MIT
+repository-code: "https://github.com/agv-upm/impro"
+url: "https://agv-upm.github.io/impro/"
+keywords:
+  - environmental impact assessment
+  - EIA
+  - systematic methodology
+  - Gómez Orea
+  - transformation functions
+  - decision support
+  - open-access software
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "Bridging methodology and practice in Environmental Impact Assessment: transparent operationalisation of structured impact evaluation for alternative comparison"
+  authors:
+    - family-names: "Gómez Villarino"
+      given-names: "Alejandro"
+    - family-names: "Gómez Villarino"
+      given-names: "Teresa"
+    - family-names: "Gómez Villarino"
+      given-names: "Miguel"
+    - family-names: "López Santiago"
+      given-names: "Jesús"
+  journal: "Environmental Impact Assessment Review"
+  year: 2026
